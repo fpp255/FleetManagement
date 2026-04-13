@@ -60,6 +60,7 @@ class Proyek extends CI_Controller {
                 $dataProyek = array(
                     'nama_proyek'       => $this->input->post('nmProyek'),
                     'status_proyek'     => $this->input->post('statusProyek'),
+                    'tabungan'          => $this->input->post('tabungan'),
                     'is_delete'         => 0,
                     'created_at'        => date('Y-m-d H:i:s'),
                     'updated_at'        => date('Y-m-d H:i:s')
